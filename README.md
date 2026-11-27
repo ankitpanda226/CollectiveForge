@@ -1,0 +1,82 @@
+# CollectiveForge
+
+Collective communication correctness and measurement laboratory.
+
+## Implemented milestone
+
+- CPU ring ReduceScatter + AllGather simulator with padded uneven chunks.
+- Single-process multi-GPU NCCL FP32 sum AllReduce benchmark.
+- Independent CPU sum validation for every rank, peer-access matrix and topology logs.
+- Simple host-staged D2H → CPU sum → H2D baseline.
+- Warmed NCCL timing includes host launch overhead and final stream synchronization.
+
+NCCL benchmark requires at least two visible GPUs and NCCL headers/library.
+Set NCCL_HOME or load the actual COOK module in config/modules.sh. CPU tests
+exercise 1–7 ranks, empty and nondivisible element counts. GPU CTest returns
+skip code 77 when insufficient GPUs are visible. The default batch allocation
+requests two GPUs; the final benchmark must run and pass before the job succeeds.
+
+CSV algorithm bandwidth = per-rank payload / wall time. NCCL bus bandwidth
+uses algorithm bandwidth × 2 × (ranks−1)/ranks. Host-staged bus bandwidth is 0
+(not applicable). Both measurements include host overhead; neither is a pure
+GPU-event latency measurement. The host baseline is intentionally simple.
+
+The custom ring is a CPU simulation, not a CUDA transport. Custom GPU ring,
+NVSHMEM, topology-aware scheduling, multi-node execution, compute/communication
+overlap and fault recovery remain future work.
+
+## Local checks (Mac or Linux, no CUDA required)
+
+```bash
+bash scripts/test-local.sh
+```
+
+When Python 3 and rsync are present, CTest also verifies the remote workflow
+with a local SSH/Slurm test double. It does not contact COOK.
+
+## GPU build (Linux NVIDIA host, inside an allocation on COOK)
+
+```bash
+cmake -S . -B build-gpu -DENABLE_CUDA=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_ARCHITECTURES=native
+cmake --build build-gpu --parallel 4
+ctest --test-dir build-gpu --output-on-failure
+./build-gpu/collectiveforge 2 1003
+```
+
+Compiler/toolkit compatibility is checked by CMake on the target host. The prior
+plan reports CUDA 12.6.3, GCC 11.5 and CMake 3.31.10; these are not verified in
+this checkout. CUDA 12.6 cannot compile native Blackwell code; use a compatible
+newer toolkit for Blackwell, or select a supported T4/1080 Ti allocation.
+
+## COOK remote execution
+
+```bash
+bash scripts/cook.sh inspect
+# Edit config/modules.sh with the discovered CUDA/GCC/NCCL module names.
+bash scripts/cook.sh submit gtx
+bash scripts/cook.sh status
+bash scripts/cook.sh fetch
+```
+
+SSH uses config/ssh_config for cook.cs.umass.edu and ankitpanda@umass.edu.
+Connect to the university VPN if required; authenticate through your local SSH
+agent or terminal prompt. No passwords or private keys belong in this repository.
+The scripts use the SSH config directly and do not change ~/.ssh/config.
+
+`submit` syncs source without deleting remote files, creates an independent
+source snapshot under ~/gpu-projects/CollectiveForge/runs/, and queues a 15-minute
+single-node Slurm job. Pass a discovered partition name instead of gtx when
+needed. The batch file requests 2 GPU(s), four CPUs and 8 GiB RAM.
+Existing remote starter directories are preserved. Compilation, GPU inspection,
+tests and benchmarks execute inside the allocation. No CUDA_VISIBLE_DEVICES
+is set. Job IDs, source checksums, tool versions, topology, validation output,
+CSV and exit status are retained. A failed build/test stops the job.
+
+`fetch` retrieves snapshots and results under results/remote/. Check exit-code.txt,
+tests.txt, benchmark.csv and Slurm accounting; COMPLETED alone is insufficient.
+
+## Status and references
+
+See docs/STATUS.md for the actual validation performed, and docs/REFERENCES.md
+for the primary API documentation used. GPU measurements are generated only by
+successful runs; no benchmark results are bundled as evidence of performance.
