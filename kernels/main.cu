@@ -2,7 +2,11 @@
 #include "reference.hpp"
 #include <nccl.h>
 #include <chrono>
-inline void nccl_check(ncclResult_t s){require(s==ncclSuccess,std::string("NCCL: ")+ncclGetErrorString(s));}
+inline void nccl_check(ncclResult_t status,const char* call,const char* file,int line){
+    if(status!=ncclSuccess) throw std::runtime_error(std::string(file)+":"+std::to_string(line)+
+        " "+call+": "+ncclGetErrorString(status));
+}
+#define NCCL(call) nccl_check((call),#call,__FILE__,__LINE__)
 int main(int argc,char** argv){try{
     require(argc==1||argc==3,"usage: collectiveforge [GPUS ELEMENTS]");
     int ranks=argc==3?positive(argv[1],16):2,count=argc==3?positive(argv[2],16777216):262147,available=0;
@@ -16,10 +20,13 @@ int main(int argc,char** argv){try{
         CUDA(cudaStreamCreate(&streams[r]));CUDA(cudaMemcpy(send[r],input[r].data(),std::size_t(count)*sizeof(float),cudaMemcpyHostToDevice));
         for(int other=0;other<ranks;++other){int access=0;CUDA(cudaDeviceCanAccessPeer(&access,r,other));std::cerr<<"peer,"<<r<<","<<other<<","<<access<<"\n";}
     }
-    nccl_check(ncclCommInitAll(comm.data(),ranks,devices.data()));
+    int nccl_version=0;NCCL(ncclGetVersion(&nccl_version));
+    std::cerr<<"nccl_runtime_version="<<nccl_version<<" header_version="<<NCCL_VERSION_CODE<<"\n";
+    std::cerr<<"initializing NCCL communicator for "<<ranks<<" visible devices\n";
+    NCCL(ncclCommInitAll(comm.data(),ranks,devices.data()));
     auto sync=[&]{for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));CUDA(cudaStreamSynchronize(streams[r]));}};
-    auto collective=[&]{nccl_check(ncclGroupStart());for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));
-        nccl_check(ncclAllReduce(send[r],recv[r],count,ncclFloat,ncclSum,comm[r],streams[r]));}nccl_check(ncclGroupEnd());};
+    auto collective=[&]{NCCL(ncclGroupStart());for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));
+        NCCL(ncclAllReduce(send[r],recv[r],count,ncclFloat,ncclSum,comm[r],streams[r]));}NCCL(ncclGroupEnd());};
     auto ref=sum_reference(input);std::vector<float> got(count);
     auto validate=[&]{float error=0;for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));CUDA(cudaMemcpy(got.data(),recv[r],std::size_t(count)*sizeof(float),cudaMemcpyDeviceToHost));error=std::max(error,compare(got,ref));}return error;};
     for(int i=0;i<5;++i)collective();sync();float error=validate();
@@ -37,5 +44,5 @@ int main(int argc,char** argv){try{
     staged();error=validate();start=std::chrono::steady_clock::now();for(int i=0;i<5;++i)staged();
     ms=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-start).count()/5;
     std::cout<<"host_staged,"<<ranks<<","<<count<<","<<ms<<","<<count*sizeof(float)/(ms*1e6)<<",0,"<<error<<"\n";
-    for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));nccl_check(ncclCommDestroy(comm[r]));CUDA(cudaStreamDestroy(streams[r]));CUDA(cudaFree(send[r]));CUDA(cudaFree(recv[r]));}
+    for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));NCCL(ncclCommDestroy(comm[r]));CUDA(cudaStreamDestroy(streams[r]));CUDA(cudaFree(send[r]));CUDA(cudaFree(recv[r]));}
 }catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}}

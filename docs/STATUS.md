@@ -23,22 +23,18 @@ code locally, upload a source snapshot, submit via Slurm, download results,
 and analyze locally. No SSH key is required. The assistant does not authenticate
 to COOK or receive passwords.
 
+## Verified on COOK — job 3744
+
+CUDA compilation and NCCL linking passed. CPU reference and workflow tests
+passed. The two-GPU test initialized two GTX 1080 Ti devices, then a NCCL call
+returned an unhandled system error. Overall job failed (CTest exit code 8),
+with no final benchmark. NCCL header version is 2.29.3. See RUN_3744.md.
+
 ## Pending on COOK
 
-The local session has no CUDA compiler or NVIDIA GPU. GPU source has been
-written and reviewed but has not been compiled, correctness-tested or timed.
-Loading the listed modules and compiler compatibility still require the first
-allocated smoke job. No actual jobs have been submitted from these repositories.
-
-User-supplied metadata inspection found NCCL headers and the versioned runtime
-library in the PyTorch installation. config/modules.sh now checks those exact
-files, and cook.sbatch passes their absolute paths to CMake. See
-COOK_ENVIRONMENT.md for paths. Loading/linking, GPU compatibility and collective
-correctness remain unverified until the allocated two-GPU job runs.
-
-Only mark GPU correctness and performance verified after inspecting job exit
-status, test output and benchmark CSV. Advanced roadmap features listed in the
-README remain unimplemented.
+Run the diagnostic-enabled snapshot, identify the underlying NCCL failure,
+and validate the two-GPU collective. GPU correctness/performance are unverified.
+Advanced roadmap features listed in the README remain unimplemented.
 
 ## Snapshot workflow correction — November 29, 2026
 

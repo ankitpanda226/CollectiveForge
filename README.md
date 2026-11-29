@@ -99,6 +99,14 @@ CSV and exit status are retained. A failed build/test stops the job.
 `fetch` retrieves snapshots and results under results/remote/. Check exit-code.txt,
 tests.txt, benchmark.csv and Slurm accounting; COMPLETED alone is insufficient.
 
+## Current diagnostic run
+
+Job 3744 compiled and linked, but the NCCL GPU test failed with a system error.
+The batch job now enables per-process NCCL INFO logs under results/cook-JOBID/,
+plus linked-library and shared-memory diagnostics. No transport settings are
+changed. See docs/RUN_3744.md. Diagnostic timings are not a clean performance
+baseline; resolve the failure and disable debug logging before final measurement.
+
 ## Status and references
 
 See docs/STATUS.md for the actual validation performed, and docs/REFERENCES.md
