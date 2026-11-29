@@ -48,6 +48,19 @@ COOK output confirms the CUDA 12.6.3 and CMake 3.31.10 module names; the host
 compiler and actual GPU build remain unverified. CUDA 12.6 cannot compile native Blackwell code; use a compatible
 newer toolkit for Blackwell, or select a supported T4/1080 Ti allocation.
 
+## NCCL discovery (metadata only)
+
+From your Mac, run:
+
+```bash
+ssh -l 'ankitpanda@umass.edu' cook.cs.umass.edu 'bash -s' < scripts/inspect-nccl.sh
+```
+
+This reads module configuration and candidate NCCL headers/library paths without
+importing PyTorch or running GPU computation. Share the output to configure the
+actual dependency path. Finding a library alone does not establish usable headers
+or compatibility; the allocated build and two-GPU smoke run must verify those.
+
 ## COOK remote execution
 
 NCCL headers/library are still unverified. Resolve NCCL before submitting this
