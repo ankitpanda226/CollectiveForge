@@ -4,8 +4,8 @@ CUDA/NCCL multi-GPU AllReduce correctness and benchmarking laboratory, with an
 independent CPU ring-collective model.
 
 **Status:** two-GPU NCCL execution and correctness validated on Tesla T4.
-Repeated clean timing, custom GPU collectives and multi-node execution remain
-future work.
+The repeated measurement sweep is prepared locally; its GPU run is pending.
+Custom GPU collectives and multi-node execution remain future work.
 
 ## Implemented
 
@@ -82,6 +82,13 @@ failures. Those exclusions are site-specific, not a transport optimization.
 [References](docs/REFERENCES.md).
 
 ## Next work
+
+The next batch runs a ten-message-size sweep (4 bytes–64 MiB per GPU), with
+four independent process trials and balanced backend order. It uses NCCL WARN
+logging and equal warmups/iterations for both backends, synchronizing every
+operation. This changes the historical timing method; it is not a logging-only
+speedup experiment. All three local test groups pass; the expanded CUDA run
+and new measurements are pending. See [protocol](docs/BENCHMARK_SUITE.md).
 
 Repeated message-size/rank sweeps with diagnostics reduced, followed by
 compute/communication overlap experiments. Custom GPU ring transport, NVSHMEM,

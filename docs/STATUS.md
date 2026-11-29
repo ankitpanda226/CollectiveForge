@@ -1,5 +1,14 @@
 # Validation status — November 29, 2026
 
+## Repeated measurement sweep prepared
+
+Ten message sizes (4 bytes–64 MiB per GPU), four process trials each, are
+prepared for two T4s: 40 processes / 80 samples. NCCL WARN logging replaces
+INFO/ALL. Both backends now use equal warmups/iterations and synchronize every
+operation; this timing method differs from job 3747. Three local CPU groups
+passed. The expanded six-test GPU/CPU suite and all new measurements remain
+pending. See BENCHMARK_SUITE.md for exact timing scope and audit steps.
+
 ## Verified locally
 
 - CMake CPU Debug configure/build with AppleClang 21.0.0.

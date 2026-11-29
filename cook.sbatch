@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=collectiveforge-smoke
+#SBATCH --job-name=collectiveforge-sweep
 #SBATCH --nodes=1
 #SBATCH --exclude=cook033,cook034
 #SBATCH --partition=t4
@@ -25,11 +25,12 @@ set -u
 export OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK:-1}"
 export OPENBLAS_NUM_THREADS="$OMP_NUM_THREADS"
 export MKL_NUM_THREADS="$OMP_NUM_THREADS"
-# Diagnostic run: capture the underlying NCCL system failure in per-process files.
-# Debug output goes to files so benchmark.csv remains parseable.
-export NCCL_DEBUG=INFO
-export NCCL_DEBUG_SUBSYS=ALL
-export NCCL_DEBUG_FILE="$RUN/nccl-debug.%h.%p.log"
+# Measurement run: preserve warnings, without INFO/ALL operational logging.
+export NCCL_DEBUG=WARN
+unset NCCL_DEBUG_SUBSYS NCCL_DEBUG_LEVELS
+export NCCL_DEBUG_FILE="$RUN/nccl-warnings.%h.%p.log"
+printf 'NCCL_DEBUG=%s\nNCCL_DEBUG_SUBSYS=unset\nNCCL_DEBUG_LEVELS=unset\n' "$NCCL_DEBUG" > "$RUN/logging-config.txt"
+
 {
   printf 'CUDA_VISIBLE_DEVICES=%s\n' "${CUDA_VISIBLE_DEVICES:-unset}"
   printf 'Locked memory limit: '; ulimit -l
@@ -45,7 +46,7 @@ nvcc --version > "$RUN/nvcc.txt"
 cmake --version > "$RUN/cmake.txt"
 srun --ntasks=1 nvidia-smi > "$RUN/gpus.txt"
 srun --ntasks=1 nvidia-smi topo -m > "$RUN/topology.txt"
-find kernels include tests scripts config CMakeLists.txt cook.sbatch -type f -print0 | sort -z | xargs -0 sha256sum > "$RUN/source-sha256.txt"
+find kernels include tests scripts config CMakeLists.txt cook.sbatch -type d -name __pycache__ -prune -o -type f ! -name '*.pyc' -print0 | sort -z | xargs -0 sha256sum > "$RUN/source-sha256.txt"
 # native requires CMake >=3.24; set CUDA_ARCHITECTURES=61/75/etc. only after checking the assigned GPU.
 cmake -S . -B build-gpu -DENABLE_CUDA=ON -DCMAKE_BUILD_TYPE=Release \
   -DCMAKE_CUDA_ARCHITECTURES="${CUDA_ARCHITECTURES:-native}" \
@@ -54,4 +55,6 @@ cmake --build build-gpu --parallel "${SLURM_CPUS_PER_TASK:-4}" 2>&1 | tee "$RUN/
 ldd ./build-gpu/collectiveforge > "$RUN/linked-libraries.txt"
 srun --ntasks=1 ctest --test-dir build-gpu --output-on-failure 2>&1 | tee "$RUN/tests.txt"
 srun --ntasks=1 ./build-gpu/collectiveforge 2 262147 > "$RUN/benchmark.csv"
+srun --ntasks=1 python3 scripts/benchmark_suite.py --executable ./build-gpu/collectiveforge \
+  --output "$RUN/allreduce-sweep" --gpus 2 --trials 4 --iterations 20 --warmups 5 2>&1 | tee "$RUN/sweep-progress.txt"
 date -u +%FT%TZ > "$RUN/end-utc.txt"
