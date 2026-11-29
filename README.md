@@ -67,7 +67,7 @@ or compatibility; the allocated build and two-GPU smoke run must verify those.
 
 User-supplied inspection found NCCL headers and libnccl.so.2 in COOK's PyTorch
 installation. config/modules.sh uses those files directly, and cook.sbatch passes
-their full paths to CMake. GPU compatibility and linking await the first run.
+their full paths to CMake. Linking and two-T4 correctness were verified by job 3747.
 
 ```bash
 bash scripts/cook.sh inspect
@@ -99,22 +99,22 @@ CSV and exit status are retained. A failed build/test stops the job.
 `fetch` retrieves snapshots and results under results/remote/. Check exit-code.txt,
 tests.txt, benchmark.csv and Slurm accounting; COMPLETED alone is insufficient.
 
-## Current diagnostic run
+## Verified GPU milestone
 
-Job 3744 compiled and linked, but the NCCL GPU test failed with a system error.
-Diagnostic job 3745 identified an NVML lookup failure for GPU3 on cook033 during
-NCCL initialization. Job 3746 then failed CUDA initialization on cook034, which
-also reported a device-handle error. The batch file now defaults to t4 and
-excludes cook033 and cook034, while Slurm selects two allocated GPUs. These
-exclusions are temporary until the administrator resolves the issue; the job
-may wait for eligible nodes.
-Per-process NCCL INFO logs, linked-library and shared-memory diagnostics remain
-enabled. No transport settings are changed. See docs/RUN_3745.md, docs/RUN_3746.md and the unsent
-administrator report in docs/COOK033_ISSUE.md. Diagnostic timings are not a clean performance
-baseline; resolve the failure and disable debug logging before final measurement.
+Job 3747 passed all three tests and completed the two-GPU benchmark on Tesla T4
+GPUs on cook053. NCCL and the host-staged baseline both matched the CPU sum
+exactly. See docs/RUN_3747.md for measured values and limitations.
+
+The batch file defaults to t4 and excludes cook033/cook034 after observed
+NVML/CUDA initialization failures. See docs/RUN_3745.md, docs/RUN_3746.md and
+the unsent administrator report in docs/COOK033_ISSUE.md. Exclusions are temporary
+site-specific settings pending administrator resolution.
+
+NCCL INFO logging remains enabled, and the reported timings are provisional.
+Disable verbose diagnostics before collecting final performance measurements.
 
 ## Status and references
 
 See docs/STATUS.md for the actual validation performed, and docs/REFERENCES.md
 for the primary API documentation used. GPU measurements are generated only by
-successful runs; no benchmark results are bundled as evidence of performance.
+successful runs; the measured run is documented with links to its preserved local artifacts.

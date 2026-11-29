@@ -30,18 +30,22 @@ passed. The two-GPU test initialized two GTX 1080 Ti devices, then a NCCL call
 returned an unhandled system error. Overall job failed (CTest exit code 8),
 with no final benchmark. NCCL header version is 2.29.3. See RUN_3744.md.
 
-## Pending on COOK
+## Verified on COOK — job 3747
 
-Diagnostic job 3745 identifies ncclCommInitAll failing after an NVML lookup of
-GPU index 3 on cook033 returned Unknown Error. Header/runtime NCCL versions
-match (2.29.3); linking succeeded. See RUN_3745.md for evidence.
+The t4 allocation on cook053 built and passed all three tests. The final
+262147-element two-GPU AllReduce benchmark completed with exit status 0,
+with exact CPU-reference agreement on both Tesla T4 devices. NCCL header/runtime
+versions matched at 2.29.3. See RUN_3747.md for provisional timings and limits.
 
-Job 3746 ran on cook034 but failed at cudaGetDeviceCount before NCCL started.
-That node also reported an unknown GPU1 handle; see RUN_3746.md. The next batch
-allocation defaults to t4 and excludes both cook033 and cook034, retaining two
-Slurm-assigned GPUs and diagnostic logs. GPU correctness/performance remain
-unverified. COOK033_ISSUE.md contains an updated unsent administrator report.
-Advanced roadmap features listed in the README remain unimplemented.
+## Remaining work
+
+Jobs 3745/3746 diagnosed NVML/CUDA initialization failures on cook033/cook034.
+Those nodes remain excluded; the underlying cause requires administrator
+investigation. The prepared administrator report has not been sent.
+
+Reduce diagnostic logging and collect independent repeats across message sizes
+for a clean performance baseline. Advanced roadmap features listed in the README
+remain unimplemented.
 
 ## Snapshot workflow correction — November 29, 2026
 
