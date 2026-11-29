@@ -11,7 +11,9 @@ Collective communication correctness and measurement laboratory.
 - Warmed NCCL timing includes host launch overhead and final stream synchronization.
 
 NCCL benchmark requires at least two visible GPUs and NCCL headers/library.
-Set NCCL_HOME or load the actual COOK module in config/modules.sh. CPU tests
+The COOK batch configuration uses the discovered NCCL installation described in
+config/modules.sh. For other hosts, set NCCL_HOME and, if necessary, explicitly
+pass -DNCCL_LIBRARY=/absolute/path/libnccl.so.2 to CMake. CPU tests
 exercise 1–7 ranks, empty and nondivisible element counts. GPU CTest returns
 skip code 77 when insufficient GPUs are visible. The default batch allocation
 requests two GPUs; the final benchmark must run and pass before the job succeeds.
@@ -63,13 +65,13 @@ or compatibility; the allocated build and two-GPU smoke run must verify those.
 
 ## COOK remote execution
 
-NCCL headers/library are still unverified. Resolve NCCL before submitting this
-GPU job; start with TensorForge and WarpKV. The configured base modules do
-not establish that NCCL is installed.
+User-supplied inspection found NCCL headers and libnccl.so.2 in COOK's PyTorch
+installation. config/modules.sh uses those files directly, and cook.sbatch passes
+their full paths to CMake. GPU compatibility and linking await the first run.
 
 ```bash
 bash scripts/cook.sh inspect
-# The supplied module names are configured in config/modules.sh.
+# The supplied modules and discovered NCCL paths are configured.
 bash scripts/cook.sh submit gtx
 bash scripts/cook.sh status
 bash scripts/cook.sh fetch

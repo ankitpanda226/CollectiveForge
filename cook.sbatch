@@ -21,6 +21,8 @@ source config/modules.sh
 command -v nvcc >/dev/null || { echo 'nvcc missing: configure config/modules.sh with verified COOK module names'; exit 1; }
 date -u +%FT%TZ > "$RUN/start-utc.txt"
 module list > "$RUN/modules.txt" 2>&1 || true
+printf 'NCCL_HOME=%s\nNCCL_LIBRARY=%s\n' "$NCCL_HOME" "$NCCL_LIBRARY" > "$RUN/nccl-paths.txt"
+grep -E '^#define NCCL_(MAJOR|MINOR|PATCH|SUFFIX)' "$NCCL_HOME/include/nccl.h" > "$RUN/nccl-version.txt" || true
 nvcc --version > "$RUN/nvcc.txt"
 cmake --version > "$RUN/cmake.txt"
 srun --ntasks=1 nvidia-smi > "$RUN/gpus.txt"
@@ -28,7 +30,8 @@ srun --ntasks=1 nvidia-smi topo -m > "$RUN/topology.txt"
 find kernels include tests scripts config CMakeLists.txt cook.sbatch -type f -print0 | sort -z | xargs -0 sha256sum > "$RUN/source-sha256.txt"
 # native requires CMake >=3.24; set CUDA_ARCHITECTURES=61/75/etc. only after checking the assigned GPU.
 cmake -S . -B build-gpu -DENABLE_CUDA=ON -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_CUDA_ARCHITECTURES="${CUDA_ARCHITECTURES:-native}" 2>&1 | tee "$RUN/configure.txt"
+  -DCMAKE_CUDA_ARCHITECTURES="${CUDA_ARCHITECTURES:-native}" \
+  -DNCCL_INCLUDE_DIR="$NCCL_HOME/include" -DNCCL_LIBRARY="$NCCL_LIBRARY" 2>&1 | tee "$RUN/configure.txt"
 cmake --build build-gpu --parallel "${SLURM_CPUS_PER_TASK:-4}" 2>&1 | tee "$RUN/build.txt"
 srun --ntasks=1 ctest --test-dir build-gpu --output-on-failure 2>&1 | tee "$RUN/tests.txt"
 srun --ntasks=1 ./build-gpu/collectiveforge 2 262147 > "$RUN/benchmark.csv"

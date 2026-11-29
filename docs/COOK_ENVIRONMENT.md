@@ -23,6 +23,17 @@ checked by the CUDA build. Do not switch to k80 or rtx without checking their
 GPU model and toolkit compatibility. CUDA 12.6 native compilation is not a
 Blackwell configuration.
 
-No NCCL module appears in the supplied listing. NCCL headers and libraries
-may exist elsewhere, but their availability and location are unverified.
-CollectiveForge's GPU job must wait for that dependency check.
+## NCCL discovery
+
+User-supplied output from scripts/inspect-nccl.sh found:
+
+```text
+/nfs/opt/modules/software/pytorch-r580/2.13-cu126/lib/python3.13/site-packages/nvidia/nccl/include/nccl.h
+/nfs/opt/modules/software/pytorch-r580/2.13-cu126/lib/python3.13/site-packages/nvidia/nccl/lib/libnccl.so.2
+```
+
+The batch configuration uses these files directly without loading PyTorch.
+The versioned library path is passed explicitly to CMake, so an unversioned
+libnccl.so development symlink is not required. Its directory is added to the
+job's runtime library search path. A successful allocated build/run is still
+required to establish linker, driver and GPU compatibility.

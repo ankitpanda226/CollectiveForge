@@ -30,9 +30,11 @@ written and reviewed but has not been compiled, correctness-tested or timed.
 Loading the listed modules and compiler compatibility still require the first
 allocated smoke job. No actual jobs have been submitted from these repositories.
 
-CollectiveForge additionally needs verification of NCCL headers/library before
-its GPU submission. A PyTorch module is listed, but that alone does not establish
-standalone NCCL development files are installed.
+User-supplied metadata inspection found NCCL headers and the versioned runtime
+library in the PyTorch installation. config/modules.sh now checks those exact
+files, and cook.sbatch passes their absolute paths to CMake. See
+COOK_ENVIRONMENT.md for paths. Loading/linking, GPU compatibility and collective
+correctness remain unverified until the allocated two-GPU job runs.
 
 Only mark GPU correctness and performance verified after inspecting job exit
 status, test output and benchmark CSV. Advanced roadmap features listed in the
