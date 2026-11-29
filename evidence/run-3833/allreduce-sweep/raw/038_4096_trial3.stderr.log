@@ -1,0 +1,9 @@
+seed=4003 iterations=20 warmups=5 order=1 timing=host_wall_sync_each_iteration NCCL_DEBUG=WARN
+device=Tesla T4 compute=7.5
+peer,0,0,0
+peer,0,1,1
+device=Tesla T4 compute=7.5
+peer,1,0,1
+peer,1,1,0
+nccl_runtime_version=22903 header_version=22903
+initializing NCCL communicator for 2 visible devices

@@ -1,0 +1,3 @@
+backend,gpus,elements,payload_bytes,host_wall_ms,algorithm_gbps,bus_gbps,max_abs_error
+host_staged,2,4194304,16777216,18.2216799,0.92072828,0,0
+nccl,2,4194304,16777216,2.39305435,7.01079606,7.01079606,0

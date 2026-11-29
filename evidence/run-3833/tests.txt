@@ -1,0 +1,18 @@
+Internal ctest changing into directory: /nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261129T230233Z-2126086/build-gpu
+Test project /nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261129T230233Z-2126086/build-gpu
+    Start 1: reference
+1/6 Test #1: reference ........................   Passed    0.01 sec
+    Start 2: benchmark_suite
+2/6 Test #2: benchmark_suite ..................   Passed    0.79 sec
+    Start 3: remote_workflow
+3/6 Test #3: remote_workflow ..................   Passed    0.60 sec
+    Start 4: gpu_0
+4/6 Test #4: gpu_0 ............................   Passed    1.62 sec
+    Start 5: gpu_single_element
+5/6 Test #5: gpu_single_element ...............   Passed    1.49 sec
+    Start 6: gpu_options
+6/6 Test #6: gpu_options ......................   Passed    1.50 sec
+
+100% tests passed, 0 tests failed out of 6
+
+Total Test time (real) =   6.05 sec

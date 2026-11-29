@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261129T230233Z-2126086/build-gpu/collectiveforge",
+    "2",
+    "16384",
+    "--seed",
+    "4002",
+    "--iterations",
+    "20",
+    "--warmups",
+    "5",
+    "--order",
+    "2"
+  ],
+  "returncode": 0
+}

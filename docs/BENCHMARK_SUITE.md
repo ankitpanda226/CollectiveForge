@@ -1,8 +1,9 @@
 # Repeated two-GPU AllReduce benchmark
 
-This protocol prepares clean repeated measurements after the provisional,
-INFO-logging-enabled single-payload run in job 3747. New GPU execution and
-results are pending; the existing historical report remains unchanged.
+This protocol defines repeated measurements after the provisional,
+INFO-logging-enabled single-payload run in job 3747. Job 3833 completed all
+forty processes and passed all six tests. See RUN_3833.md for audited results;
+the earlier report remains unchanged.
 
 ## Workloads and controls
 
@@ -95,4 +96,4 @@ or proof of performance across topologies.
 All three local CPU CTest groups passed, including option limits, reference
 models, parser/bandwidth arithmetic, scheduling, failure/timeout preservation,
 and mocked immutable-snapshot submission/fetch. Bash syntax passed. The new
-CUDA/NCCL executable and measurements still require the allocated COOK run.
+CUDA/NCCL executable and measurements were subsequently verified by job 3833.

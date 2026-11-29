@@ -1,5 +1,16 @@
 # Validation status — November 29, 2026
 
+## Repeated AllReduce baseline verified — job 3833
+
+All six tests passed without GPU skips. All 17 source hashes, 40 processes,
+80 unique samples and 20 recomputed summaries were verified. Both backends
+matched the CPU sum exactly in every sample. WARN-level files contained only
+version banners. On two T4s, NCCL had lower medians on six of ten payload sizes;
+at 64 MiB/GPU it reached 7.12 GB/s and was 9.16× faster than simple host staging.
+Host staging had lower medians at the four smallest sizes. See RUN_3833.md for
+timing scope, spread and historical comparison limits. The repeated baseline
+is complete; custom transport, multi-node and overlap remain unimplemented.
+
 ## Repeated measurement sweep prepared
 
 Ten message sizes (4 bytes–64 MiB per GPU), four process trials each, are

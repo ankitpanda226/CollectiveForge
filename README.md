@@ -4,7 +4,7 @@ CUDA/NCCL multi-GPU AllReduce correctness and benchmarking laboratory, with an
 independent CPU ring-collective model.
 
 **Status:** two-GPU NCCL execution and correctness validated on Tesla T4.
-The repeated measurement sweep is prepared locally; its GPU run is pending.
+A repeated ten-payload baseline is validated, with forty process trials.
 Custom GPU collectives and multi-node execution remain future work.
 
 ## Implemented
@@ -18,7 +18,7 @@ Custom GPU collectives and multi-node execution remain future work.
 The custom ring is a **CPU model**. GPU communication uses the NCCL library;
 this project does not implement a custom CUDA ring transport.
 
-## Verified two-GPU milestone
+## Historical first two-GPU milestone
 
 Job 3747 ran on **two Tesla T4 GPUs** with NCCL 2.29.3 and passed all three
 checks. At **262147 FP32 elements per GPU** (about 1 MiB), both backends matched
@@ -81,19 +81,36 @@ failures. Those exclusions are site-specific, not a transport optimization.
 [Environment](docs/COOK_ENVIRONMENT.md) · [Validation history](docs/STATUS.md) ·
 [References](docs/REFERENCES.md).
 
+## Repeated two-GPU baseline
+
+Job 3833 passed **6/6 checks** and completed an audited sweep of ten payload
+sizes (4 B–64 MiB per GPU), four processes per size and **80 samples**. Every
+sample matched the independent CPU sum exactly on every rank. NCCL WARN files
+contained only version banners; INFO/TRACE logging was absent.
+
+On two Tesla T4 GPUs, NCCL had lower medians on **6/10 payload sizes**. At
+**64 MiB/GPU**, it measured **9.423 ms / 7.12 GB/s algorithm bandwidth**, versus
+86.353 ms for the simple pageable host-staged baseline (**9.16×** ratio).
+Host staging had lower medians at the four smallest sizes; this is not a
+universal NCCL speedup claim or a custom GPU transport result.
+
+Both backends use five warmups, twenty timed iterations and synchronization
+after every operation. These are host-wall measurements, including launches,
+device switching and synchronization. This differs from job 3747's timing
+method; the two runs cannot isolate a logging-only effect. Four trials and one
+allocation do not establish confidence intervals, rank scaling or other
+GPU/topology performance. All samples, including an outlier, were retained.
+
+[Repeated-run report](docs/RUN_3833.md) ·
+[Summary CSV](evidence/run-3833/allreduce-sweep/summary.csv) ·
+[Raw trial records](evidence/run-3833/allreduce-sweep/raw) ·
+[Benchmark protocol](docs/BENCHMARK_SUITE.md)
+
 ## Next work
 
-The next batch runs a ten-message-size sweep (4 bytes–64 MiB per GPU), with
-four independent process trials and balanced backend order. It uses NCCL WARN
-logging and equal warmups/iterations for both backends, synchronizing every
-operation. This changes the historical timing method; it is not a logging-only
-speedup experiment. All three local test groups pass; the expanded CUDA run
-and new measurements are pending. See [protocol](docs/BENCHMARK_SUITE.md).
-
-Repeated message-size/rank sweeps with diagnostics reduced, followed by
-compute/communication overlap experiments. Custom GPU ring transport, NVSHMEM,
-topology-aware scheduling, multi-node execution and fault recovery are not
-implemented.
+Broader topology/rank evaluation and compute/communication overlap experiments.
+Custom GPU ring transport, NVSHMEM, topology-aware scheduling, multi-node
+execution and fault recovery are not implemented.
 
 Related projects: [TensorForge](https://github.com/ankitpanda226/TensorForge) ·
 [WarpKV](https://github.com/ankitpanda226/WarpKV).
