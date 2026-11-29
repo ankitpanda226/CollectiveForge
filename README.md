@@ -72,7 +72,7 @@ their full paths to CMake. GPU compatibility and linking await the first run.
 ```bash
 bash scripts/cook.sh inspect
 # The supplied modules and discovered NCCL paths are configured.
-bash scripts/cook.sh submit gtx
+bash scripts/cook.sh submit t4
 bash scripts/cook.sh status
 bash scripts/cook.sh fetch
 ```
@@ -89,7 +89,7 @@ timestamped source snapshots.
 
 `submit` syncs source without deleting remote files, creates an independent
 source snapshot under ~/gpu-projects/CollectiveForge/runs/, and queues a 15-minute
-single-node Slurm job. Pass a discovered partition name instead of gtx when
+single-node Slurm job. Pass a discovered partition name instead of t4 when
 needed. The batch file requests 2 GPU(s), four CPUs and 8 GiB RAM.
 Existing remote starter directories are preserved. Compilation, GPU inspection,
 tests and benchmarks execute inside the allocation. No CUDA_VISIBLE_DEVICES
@@ -103,11 +103,13 @@ tests.txt, benchmark.csv and Slurm accounting; COMPLETED alone is insufficient.
 
 Job 3744 compiled and linked, but the NCCL GPU test failed with a system error.
 Diagnostic job 3745 identified an NVML lookup failure for GPU3 on cook033 during
-NCCL initialization. The batch file now excludes cook033, while Slurm selects
-the two allocated GPUs on another eligible node. The exclusion is temporary
-until the administrator resolves the issue; the job may wait for other nodes.
+NCCL initialization. Job 3746 then failed CUDA initialization on cook034, which
+also reported a device-handle error. The batch file now defaults to t4 and
+excludes cook033 and cook034, while Slurm selects two allocated GPUs. These
+exclusions are temporary until the administrator resolves the issue; the job
+may wait for eligible nodes.
 Per-process NCCL INFO logs, linked-library and shared-memory diagnostics remain
-enabled. No transport settings are changed. See docs/RUN_3745.md and the unsent
+enabled. No transport settings are changed. See docs/RUN_3745.md, docs/RUN_3746.md and the unsent
 administrator report in docs/COOK033_ISSUE.md. Diagnostic timings are not a clean performance
 baseline; resolve the failure and disable debug logging before final measurement.
 

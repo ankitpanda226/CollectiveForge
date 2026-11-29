@@ -36,10 +36,11 @@ Diagnostic job 3745 identifies ncclCommInitAll failing after an NVML lookup of
 GPU index 3 on cook033 returned Unknown Error. Header/runtime NCCL versions
 match (2.29.3); linking succeeded. See RUN_3745.md for evidence.
 
-The next batch allocation excludes cook033, retaining two Slurm-assigned GPUs
-and diagnostic logs. Validate the collective on another node; GPU correctness
-and performance remain unverified. COOK033_ISSUE.md contains an unsent admin
-report; the underlying driver/device cause requires investigation.
+Job 3746 ran on cook034 but failed at cudaGetDeviceCount before NCCL started.
+That node also reported an unknown GPU1 handle; see RUN_3746.md. The next batch
+allocation defaults to t4 and excludes both cook033 and cook034, retaining two
+Slurm-assigned GPUs and diagnostic logs. GPU correctness/performance remain
+unverified. COOK033_ISSUE.md contains an updated unsent administrator report.
 Advanced roadmap features listed in the README remain unimplemented.
 
 ## Snapshot workflow correction — November 29, 2026

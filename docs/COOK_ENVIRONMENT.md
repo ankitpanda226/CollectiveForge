@@ -17,7 +17,9 @@ Reported partitions: k80, gtx (default), t4, rtx. Each reported a two-hour
 maximum. GRES lists GPU resources on nodes; it does not establish that those
 GPUs are currently idle or identify their exact models.
 
-The first smoke runs use gtx and CUDA 12.6.3, with a 15-minute limit.
+The first smoke runs used gtx and CUDA 12.6.3, with a 15-minute limit.
+After device-query failures on cook033 and cook034, CollectiveForge now
+defaults to t4, excludes those nodes and retains the same CUDA module.
 No GCC module was listed; the module-provided/default host compiler must be
 checked by the CUDA build. Do not switch to k80 or rtx without checking their
 GPU model and toolkit compatibility. CUDA 12.6 native compilation is not a
