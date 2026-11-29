@@ -32,8 +32,14 @@ with no final benchmark. NCCL header version is 2.29.3. See RUN_3744.md.
 
 ## Pending on COOK
 
-Run the diagnostic-enabled snapshot, identify the underlying NCCL failure,
-and validate the two-GPU collective. GPU correctness/performance are unverified.
+Diagnostic job 3745 identifies ncclCommInitAll failing after an NVML lookup of
+GPU index 3 on cook033 returned Unknown Error. Header/runtime NCCL versions
+match (2.29.3); linking succeeded. See RUN_3745.md for evidence.
+
+The next batch allocation excludes cook033, retaining two Slurm-assigned GPUs
+and diagnostic logs. Validate the collective on another node; GPU correctness
+and performance remain unverified. COOK033_ISSUE.md contains an unsent admin
+report; the underlying driver/device cause requires investigation.
 Advanced roadmap features listed in the README remain unimplemented.
 
 ## Snapshot workflow correction — November 29, 2026

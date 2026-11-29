@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 #SBATCH --job-name=collectiveforge-smoke
 #SBATCH --nodes=1
+#SBATCH --exclude=cook033
 #SBATCH --ntasks=1
 #SBATCH --gres=gpu:2
 #SBATCH --cpus-per-task=4

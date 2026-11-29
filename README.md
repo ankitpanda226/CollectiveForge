@@ -102,9 +102,13 @@ tests.txt, benchmark.csv and Slurm accounting; COMPLETED alone is insufficient.
 ## Current diagnostic run
 
 Job 3744 compiled and linked, but the NCCL GPU test failed with a system error.
-The batch job now enables per-process NCCL INFO logs under results/cook-JOBID/,
-plus linked-library and shared-memory diagnostics. No transport settings are
-changed. See docs/RUN_3744.md. Diagnostic timings are not a clean performance
+Diagnostic job 3745 identified an NVML lookup failure for GPU3 on cook033 during
+NCCL initialization. The batch file now excludes cook033, while Slurm selects
+the two allocated GPUs on another eligible node. The exclusion is temporary
+until the administrator resolves the issue; the job may wait for other nodes.
+Per-process NCCL INFO logs, linked-library and shared-memory diagnostics remain
+enabled. No transport settings are changed. See docs/RUN_3745.md and the unsent
+administrator report in docs/COOK033_ISSUE.md. Diagnostic timings are not a clean performance
 baseline; resolve the failure and disable debug logging before final measurement.
 
 ## Status and references
