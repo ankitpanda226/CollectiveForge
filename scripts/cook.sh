@@ -19,9 +19,11 @@ case "$ACTION" in
     rsync -az -e "$RSH" --exclude='.git/' --exclude='build*/' --exclude='results/' --exclude='runs/' --exclude='__pycache__/' --exclude='*.pyc' \
       "$ROOT/" "cook-gpu:$REMOTE/"
     ;;
-  submit|overlap)
+  submit|overlap|trace|multinode)
     BATCH=cook.sbatch
     if [[ "$ACTION" == overlap ]]; then BATCH=overlap.sbatch; fi
+    if [[ "$ACTION" == trace ]]; then BATCH=trace.sbatch; fi
+    if [[ "$ACTION" == multinode ]]; then BATCH=multinode.sbatch; fi
     PARTITION=${2:-t4}
     [[ "$PARTITION" =~ ^[a-zA-Z0-9_-]+$ ]] || { echo 'Invalid partition' >&2; exit 2; }
     bash "$0" sync
@@ -44,5 +46,5 @@ REMOTE_SCRIPT
     mkdir -p "$ROOT/results/remote"
     rsync -az -e "$RSH" --exclude='build*/' "cook-gpu:$REMOTE/runs/" "$ROOT/results/remote/"
     ;;
-  *) echo 'Usage: scripts/cook.sh {inspect|sync|submit [partition]|overlap [partition]|status|fetch}'; exit 2 ;;
+  *) echo 'Usage: scripts/cook.sh {inspect|sync|submit [partition]|overlap [partition]|trace [partition]|multinode [partition]|status|fetch}'; exit 2 ;;
 esac

@@ -1,0 +1,5 @@
+mode,device,compute_kernels,communication_kernels,overlap_us,overlap_observed
+serial,0,2,2,0,False
+serial,1,2,2,0,False
+concurrent,0,2,2,183.2294921875,True
+concurrent,1,2,2,169.3427734375,True

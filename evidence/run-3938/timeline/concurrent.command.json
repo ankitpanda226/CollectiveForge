@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/nfs/opt/modules/software/pytorch-r580/2.13-cu126/bin/python3",
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043633Z-2140793/scripts/timeline_suite.py",
+    "--library",
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043633Z-2140793/build-gpu/libcollectiveforge_trace.so",
+    "--worker",
+    "concurrent",
+    "--trace",
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043633Z-2140793/results/cook-3938/timeline/concurrent.trace.json"
+  ],
+  "status": "complete",
+  "returncode": 0
+}

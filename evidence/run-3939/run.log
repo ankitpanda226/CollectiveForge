@@ -1,0 +1,96 @@
+-- The CXX compiler identification is GNU 11.5.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The CUDA compiler identification is NVIDIA 12.6.85 with host compiler GNU 11.5.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /nfs/opt/modules/software/cuda/12.6.3/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: /nfs/opt/modules/software/cuda/12.6.3/include (found version "12.6.85")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (7.5s)
+-- Generating done (1.5s)
+-- Build files have been written to: /nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043639Z-2140980/build-gpu
+[  7%] Building CXX object CMakeFiles/reference_tests.dir/tests/reference_tests.cpp.o
+[ 14%] Building CXX object CMakeFiles/overlap_reference_tests.dir/tests/overlap_reference_tests.cpp.o
+[ 21%] Linking CXX executable overlap_reference_tests
+[ 21%] Built target overlap_reference_tests
+[ 28%] Building CXX object CMakeFiles/completion_tests.dir/tests/completion_tests.cpp.o
+[ 35%] Linking CXX executable reference_tests
+[ 35%] Built target reference_tests
+[ 42%] Building CUDA object CMakeFiles/collectiveforge.dir/kernels/main.cu.o
+[ 50%] Linking CXX executable completion_tests
+[ 50%] Built target completion_tests
+[ 57%] Building CUDA object CMakeFiles/collectiveforge_overlap.dir/kernels/overlap.cu.o
+[ 64%] Linking CUDA executable collectiveforge
+[ 64%] Built target collectiveforge
+[ 71%] Building CUDA object CMakeFiles/collectiveforge_distributed.dir/kernels/distributed.cu.o
+[ 78%] Linking CUDA executable collectiveforge_overlap
+[ 78%] Built target collectiveforge_overlap
+[ 85%] Building CUDA object CMakeFiles/collectiveforge_trace.dir/kernels/overlap.cu.o
+[ 92%] Linking CUDA executable collectiveforge_distributed
+[ 92%] Built target collectiveforge_distributed
+[100%] Linking CUDA shared library libcollectiveforge_trace.so
+[100%] Built target collectiveforge_trace
+Internal ctest changing into directory: /nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043639Z-2140980/build-gpu
+Test project /nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043639Z-2140980/build-gpu
+      Start  1: reference
+ 1/13 Test  #1: reference ........................   Passed    0.00 sec
+      Start  2: overlap_reference
+ 2/13 Test  #2: overlap_reference ................   Passed    0.01 sec
+      Start  3: completion_reference
+ 3/13 Test  #3: completion_reference .............   Passed    0.00 sec
+      Start  4: completion_protocol
+ 4/13 Test  #4: completion_protocol ..............   Passed    0.10 sec
+      Start  5: overlap_protocol
+ 5/13 Test  #5: overlap_protocol .................   Passed    0.29 sec
+      Start  6: benchmark_suite
+ 6/13 Test  #6: benchmark_suite ..................   Passed    0.38 sec
+      Start  7: remote_workflow
+ 7/13 Test  #7: remote_workflow ..................   Passed    1.39 sec
+      Start  8: overlap_gpu_ragged
+ 8/13 Test  #8: overlap_gpu_ragged ...............   Passed    1.65 sec
+      Start  9: overlap_gpu_single
+ 9/13 Test  #9: overlap_gpu_single ...............   Passed    1.52 sec
+      Start 10: overlap_gpu_rounds
+10/13 Test #10: overlap_gpu_rounds ...............   Passed    1.73 sec
+      Start 11: gpu_0
+11/13 Test #11: gpu_0 ............................   Passed    1.84 sec
+      Start 12: gpu_single_element
+12/13 Test #12: gpu_single_element ...............   Passed    1.76 sec
+      Start 13: gpu_options
+13/13 Test #13: gpu_options ......................   Passed    1.54 sec
+
+100% tests passed, 0 tests failed out of 13
+
+Total Test time (real) =  12.29 sec
+Completed w2-e16384-t1
+Completed w2-e16384-t2
+Completed w2-e16384-t3
+Completed w2-e16384-t4
+Completed w2-e262147-t1
+Completed w2-e262147-t2
+Completed w2-e262147-t3
+Completed w2-e262147-t4
+Completed w2-e4194304-t1
+Completed w2-e4194304-t2
+Completed w2-e4194304-t3
+Completed w2-e4194304-t4
+Completed w4-e16384-t1
+Completed w4-e16384-t2
+Completed w4-e16384-t3
+Completed w4-e16384-t4
+Completed w4-e262147-t1
+Completed w4-e262147-t2
+Completed w4-e262147-t3
+Completed w4-e262147-t4
+Completed w4-e4194304-t1
+Completed w4-e4194304-t2
+Completed w4-e4194304-t3
+Completed w4-e4194304-t4

@@ -1,0 +1,2 @@
+NCCL_HOME=/nfs/opt/modules/software/pytorch-r580/2.13-cu126/lib/python3.13/site-packages/nvidia/nccl
+NCCL_LIBRARY=/nfs/opt/modules/software/pytorch-r580/2.13-cu126/lib/python3.13/site-packages/nvidia/nccl/lib/libnccl.so.2

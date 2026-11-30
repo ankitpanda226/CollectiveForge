@@ -1,0 +1,10 @@
+USDT:2026-11-29 23:37:03 122602:122602 SyncActivityProfilerHandler.cpp:52] profiler_start
+experiment=independent_fp32_fma timing=host_wall_sync_both_streams_each_iteration seed=7201 iterations=1 warmups=1 order=1 stream_flags=nonblocking NCCL_DEBUG=WARN
+device=Tesla T4 compute=7.5
+peer,0,0,0
+peer,0,1,1
+device=Tesla T4 compute=7.5
+peer,1,0,1
+peer,1,1,0
+nccl_runtime_version=22903 header_version=22903
+USDT:2026-11-29 23:37:04 122602:122602 SyncActivityProfilerHandler.cpp:59] profiler_stop

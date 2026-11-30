@@ -67,6 +67,14 @@ printf 'Submitted batch job 12345\\n'
     assert 'overlap.sbatch' in overlap.stdout
     assert run('overlap','bad;partition').returncode==2
     assert run('submit', 'bad;partition').returncode == 2
+    extra=run('trace','t4')
+    assert extra.returncode==0,extra.stdout+extra.stderr
+    assert 'trace.sbatch' in extra.stdout
+    assert run('trace','bad;partition').returncode==2
+    extra=run('multinode','t4')
+    assert extra.returncode==0,extra.stdout+extra.stderr
+    assert 'multinode.sbatch' in extra.stdout
+    assert run('multinode','bad;partition').returncode==2
     guard_env = dict(env)
     guard_env.pop('SLURM_JOB_ID', None)
     guard = subprocess.run(['bash', str(local / 'cook.sbatch')], env=guard_env,
@@ -74,4 +82,8 @@ printf 'Submitted batch job 12345\\n'
     assert guard.returncode != 0 and 'Submit via sbatch' in guard.stderr
     overlap_guard=subprocess.run(['bash',str(local/'overlap.sbatch')],env=guard_env,capture_output=True,text=True)
     assert overlap_guard.returncode!=0 and 'Submit via sbatch' in overlap_guard.stderr
+    extra_guard=subprocess.run(['bash',str(local/'trace.sbatch')],env=guard_env,capture_output=True,text=True)
+    assert extra_guard.returncode!=0 and 'Submit via sbatch' in extra_guard.stderr
+    extra_guard=subprocess.run(['bash',str(local/'multinode.sbatch')],env=guard_env,capture_output=True,text=True)
+    assert extra_guard.returncode!=0 and 'Submit via sbatch' in extra_guard.stderr
 print('COOK sync/snapshot/submit/fetch, path quoting, partition validation and allocation guard passed')

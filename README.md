@@ -6,12 +6,15 @@ independent CPU ring-collective model.
 **Status:** two-GPU NCCL execution and correctness validated on Tesla T4.
 A repeated ten-payload baseline is validated, with forty process trials.
 Independent compute/communication scheduling is also validated across six workloads.
-Custom GPU collectives and multi-node execution remain future work.
+Actual two-GPU CUDA activity traces and two-node/two- and four-rank NCCL runs are validated.
+Custom GPU collectives remain a separate research direction.
 
 ## Implemented
 
 - CPU ring ReduceScatter + AllGather simulator, including uneven/empty chunks.
-- Single-process, multi-GPU NCCL FP32 sum AllReduce.
+- Single-process multi-GPU and multi-process two-node NCCL FP32 sum AllReduce.
+- Slurm-bound GPU ranks with hostname/UUID placement checks and shared-file bootstrap.
+- Serial/concurrent compute scheduling with actual Torch/CUPTI CUDA trace evidence.
 - Independent CPU sum validation on every rank.
 - A simple host-staged D2H → CPU sum → H2D comparison path.
 - Device topology and peer-access diagnostics, recorded versions and Slurm logs.
@@ -107,12 +110,20 @@ GPU/topology performance. All samples, including an outlier, were retained.
 [Raw trial records](evidence/run-3833/allreduce-sweep/raw) ·
 [Benchmark protocol](docs/BENCHMARK_SUITE.md)
 
-## Next work
+## Actual timelines and two-node execution
 
-Broader topology/rank evaluation, additional compute workloads and timeline
-verification of concurrent execution.
-Custom GPU ring transport, NVSHMEM, topology-aware scheduling, multi-node
-execution and fault recovery are not implemented.
+Two-node execution and actual CUDA timeline capture are validated by jobs
+**3938/3939**, with **13 checks passed in each**. CUDA traces show compute/NCCL
+activity overlap on both GPUs and zero overlap in the serial control. The
+multi-node study passed **24 steps / 72 rank processes** across cook053/cook054,
+with exact CPU agreement and verified distinct GPU assignments.
+
+At 16 MiB/rank, measured algorithm bandwidth was **1.088 GB/s with two ranks** and
+**0.781 GB/s with four**. No linear-scaling or training-speedup claim is made.
+See the [completion guide](docs/COMPLETION_PASS.md), [timeline report](docs/RUN_3938.md)
+and [multi-node report](docs/RUN_3939.md).
+Additional compute workloads/topologies, custom GPU ring transport, NVSHMEM,
+topology-aware scheduling and fault recovery remain separate research directions.
 
 Related projects: [TensorForge](https://github.com/ankitpanda226/TensorForge) ·
 [WarpKV](https://github.com/ankitpanda226/WarpKV).

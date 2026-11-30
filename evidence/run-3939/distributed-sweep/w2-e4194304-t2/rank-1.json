@@ -1,0 +1,1 @@
+{"rank":1,"world":2,"elements":4194304,"seed":8102,"iterations":20,"warmups":5,"host":"cook054.cs.umass.edu","device":"Tesla T4","uuid":"a4f7e8c10b000f169c5f00423878a607","nccl_version":22903,"header_version":22903,"host_wall_ms":15.2714534,"max_abs_error":0}

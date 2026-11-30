@@ -1,0 +1,8 @@
+CUDA_VISIBLE_DEVICES=0,1
+Locked memory limit: unlimited
+NCCL_ALGO=unset
+NCCL_PROTO=unset
+CUDA_LAUNCH_BLOCKING=unset
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           189G     0  189G   0% /dev/shm
+drwxrwxrwt 2 root root 40 Nov 22 20:41 /dev/shm

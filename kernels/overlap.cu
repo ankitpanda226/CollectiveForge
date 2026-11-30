@@ -18,7 +18,11 @@ __global__ void independent_compute(const float* input,float* output,int count,i
         output[i]=x;
     }
 }
+#ifdef COLLECTIVEFORGE_TRACE_LIBRARY
+extern "C" int collectiveforge_overlap_run(int argc,char** argv){try{
+#else
 int main(int argc,char** argv){try{
+#endif
     const auto o=parse_overlap(std::vector<std::string>(argv+1,argv+argc));
     int available=0;CUDA(cudaGetDeviceCount(&available));
     require(available>=o.ranks,"not enough visible GPUs; overlap validation must not skip");
@@ -63,7 +67,9 @@ int main(int argc,char** argv){try{
     const char* names[]={"comm_only","compute_only","serial","concurrent"};
     std::cout<<std::setprecision(10)<<"path,gpus,elements,payload_bytes,compute_elements,rounds,host_wall_ms,comm_max_abs_error,compute_max_abs_error\n";
     for(int position=0;position<4;++position){
-        int mode=(position+o.order-1)%4;bool do_comm=mode!=1,do_compute=mode!=0;
+        int mode=(position+o.order-1)%4;
+        if(o.path!="all" && o.path!=names[mode])continue;
+        bool do_comm=mode!=1,do_compute=mode!=0;
         for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));
             CUDA(cudaMemsetAsync(recv[r],0xff,std::size_t(o.elements)*sizeof(float),communication[r]));
             CUDA(cudaMemsetAsync(work_output[r],0xff,std::size_t(o.compute_elements)*sizeof(float),compute[r]));}
@@ -104,4 +110,5 @@ int main(int argc,char** argv){try{
     for(int r=0;r<ranks;++r){CUDA(cudaSetDevice(r));NCCL_OVERLAP(ncclCommDestroy(comm[r]));
         CUDA(cudaEventDestroy(comm_done[r]));CUDA(cudaStreamDestroy(communication[r]));CUDA(cudaStreamDestroy(compute[r]));
         CUDA(cudaFree(send[r]));CUDA(cudaFree(recv[r]));CUDA(cudaFree(work_input[r]));CUDA(cudaFree(work_output[r]));}
+    return 0;
 }catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 1;}}

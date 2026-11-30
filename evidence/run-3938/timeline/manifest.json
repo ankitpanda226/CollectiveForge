@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "library": "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043633Z-2140793/build-gpu/libcollectiveforge_trace.so",
+  "library_sha256": "424af0613c4f2773a028917be7dfc64e298b9a708ec8081333623245e2df2bf8",
+  "completed": [
+    "serial",
+    "concurrent"
+  ]
+}

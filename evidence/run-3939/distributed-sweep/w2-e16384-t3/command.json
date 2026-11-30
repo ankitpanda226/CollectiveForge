@@ -1,0 +1,33 @@
+{
+  "command": [
+    "srun",
+    "--nodes=2",
+    "--ntasks=2",
+    "--ntasks-per-node=1",
+    "--gpus-per-task=1",
+    "--gpu-bind=single:1",
+    "--kill-on-bad-exit=1",
+    "--time=00:03:00",
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043639Z-2140980/build-gpu/collectiveforge_distributed",
+    "--rendezvous-dir",
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043639Z-2140980/rendezvous-3939/w2-e16384-t3",
+    "--output-dir",
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T043639Z-2140980/results/cook-3939/distributed-sweep/w2-e16384-t3",
+    "--elements",
+    "16384",
+    "--seed",
+    "8103",
+    "--iterations",
+    "20",
+    "--warmups",
+    "5"
+  ],
+  "task": {
+    "world": 2,
+    "elements": 16384,
+    "trial": 3,
+    "seed": 8103
+  },
+  "status": "complete",
+  "returncode": 0
+}

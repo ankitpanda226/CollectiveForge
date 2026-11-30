@@ -5,6 +5,7 @@ struct OverlapOptions {
     int ranks=2,elements=262147,compute_elements=65536,rounds=512;
     int iterations=20,warmups=5,order=1;
     unsigned seed=7201;
+    std::string path="all";
 };
 inline OverlapOptions parse_overlap(const std::vector<std::string>& args){
     OverlapOptions o;std::vector<std::string> positional;
@@ -15,6 +16,7 @@ inline OverlapOptions parse_overlap(const std::vector<std::string>& args){
             if(a=="--iterations")o.iterations=positive(v.c_str(),1000);
             else if(a=="--warmups")o.warmups=positive(v.c_str(),100);
             else if(a=="--order")o.order=positive(v.c_str(),4);
+            else if(a=="--path"){o.path=v;require(v=="all"||v=="comm_only"||v=="compute_only"||v=="serial"||v=="concurrent","invalid path");}
             else if(a=="--seed")o.seed=positive(v.c_str(),1000000000);
             else require(false,"unknown option: "+a);
         }else positional.push_back(a);

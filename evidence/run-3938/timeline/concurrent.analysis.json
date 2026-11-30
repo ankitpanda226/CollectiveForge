@@ -1,0 +1,16 @@
+[
+  {
+    "device": 0,
+    "compute_kernels": 2,
+    "communication_kernels": 2,
+    "overlap_us": 183.2294921875,
+    "overlap_observed": true
+  },
+  {
+    "device": 1,
+    "compute_kernels": 2,
+    "communication_kernels": 2,
+    "overlap_us": 169.3427734375,
+    "overlap_observed": true
+  }
+]

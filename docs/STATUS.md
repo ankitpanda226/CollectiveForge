@@ -1,5 +1,27 @@
 # Validation status — November 29, 2026
 
+## Actual timelines and two-node execution verified — jobs 3938/3939
+
+Both jobs passed all 13 checks; each source manifest matched all 32 hashes.
+Re-parsed CUDA activity traces matched saved analyses: serial overlap zero,
+concurrent aggregate intersections 183.229/169.343 us on the two GPUs across two
+operations. This is instrumented timeline evidence, not a speedup measurement.
+The two-node sweep completed 24 steps and 72 rank processes on cook053/cook054,
+with exact CPU agreement and verified UUID placement. All 24 aggregate samples
+and six summaries matched recomputation. At 16 MiB/rank, algorithm bandwidth was
+1.088 GB/s for two ranks and 0.781 GB/s for four; this does not establish efficient
+scaling. See RUN_3938.md and RUN_3939.md for full scope and evidence.
+
+## Timeline / two-node completion pass prepared — remote validation pending
+
+A C-callable native overlap library supports attempted Torch/CUPTI trace capture;
+parsing requires actual compute/NCCL kernel events on two devices. A separate
+Slurm/NCCL rank executable and controller prepare two- and four-rank runs across
+two T4 nodes, verifying host/GPU UUID placement. All seven local CPU groups pass.
+Both jobs rerun the 13-check regression suite. Trace capture prepares two worker
+processes; the distributed study prepares 24 steps / 72 rank records. These are
+local implementations, not new GPU/timeline/multi-node evidence. See COMPLETION_PASS.md.
+
 ## Independent-work scheduling verified — job 3918
 
 All 11 checks and 48 worker processes passed on two T4 GPUs with NCCL 2.29.3.
