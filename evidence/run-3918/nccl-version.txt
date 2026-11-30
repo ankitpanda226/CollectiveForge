@@ -1,0 +1,4 @@
+#define NCCL_MAJOR 2
+#define NCCL_MINOR 29
+#define NCCL_PATCH 3
+#define NCCL_SUFFIX ""

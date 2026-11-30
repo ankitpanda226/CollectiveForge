@@ -1,0 +1,27 @@
+{
+  "command": [
+    "/nfs/cook-home/ankitpanda/gpu-projects/CollectiveForge/runs/20261130T031454Z-2137498/build-gpu/collectiveforge_overlap",
+    "2",
+    "262147",
+    "131072",
+    "512",
+    "--seed",
+    "7204",
+    "--order",
+    "4",
+    "--iterations",
+    "20",
+    "--warmups",
+    "5"
+  ],
+  "task": {
+    "elements": 262147,
+    "compute_elements": 131072,
+    "rounds": 512,
+    "trial": 4,
+    "seed": 7204,
+    "order": 4
+  },
+  "status": "complete",
+  "returncode": 0
+}

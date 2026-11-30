@@ -1,5 +1,31 @@
 # Validation status — November 29, 2026
 
+## Independent-work scheduling verified — job 3918
+
+All 11 checks and 48 worker processes passed on two T4 GPUs with NCCL 2.29.3.
+All 23 source hashes matched. Raw records matched 192 unique samples, and all
+24 summaries were recomputed. Both active output-error maxima were zero against
+CPU references; 54 NCCL log files contained only version banners. Concurrent
+scheduling had lower times in all 48 paired trials, with serial/concurrent median
+ratios 1.02–1.53× across six workloads. This is synthetic independent compute and
+communication, not timeline proof, custom transport or a training speedup.
+See RUN_3918.md for ranges, controls, timing and evidence.
+
+## Compute/communication overlap prepared — GPU validation pending
+
+A separate collectiveforge_overlap executable adds communication-only,
+compute-only, per-device serial and concurrent-eligible schedules. Independent
+FP32 FMA work uses separate buffers and a CPU FMA oracle. Nonblocking streams
+and an explicit event wait enforce the serial control; every iteration waits for
+both streams on all ranks. The existing blocking AllReduce executable is intact.
+
+All five local CPU groups pass, including protocol/rotation/aggregation checks,
+retained worker failures/timeouts and the mocked overlap submission workflow.
+The dedicated two-T4 overlap job prepares 11 checks, 48 processes, 192 samples
+and 24 summaries. CUDA compilation, GPU correctness and performance are pending.
+No overlap speedup or actual concurrent kernel execution is claimed yet.
+See COMPUTE_OVERLAP.md for exact work, timing and limitations.
+
 ## Repeated AllReduce baseline verified — job 3833
 
 All six tests passed without GPU skips. All 17 source hashes, 40 processes,

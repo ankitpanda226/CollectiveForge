@@ -26,8 +26,9 @@ exec bash -c "$*"
     sbatch = binaries / 'sbatch'
     sbatch.write_text('''#!/usr/bin/env bash
 set -euo pipefail
-test -f cook.sbatch
+test -f "${@: -1}"
 test -f kernels/main.cu
+printf 'Batch script: %s\\n' "${@: -1}"
 printf 'Submitted batch job 12345\\n'
 ''')
     sbatch.chmod(0o755)
@@ -61,10 +62,16 @@ printf 'Submitted batch job 12345\\n'
     if fetched.returncode:
         raise RuntimeError(fetched.stdout + fetched.stderr)
     assert (local / 'results/remote' / snapshot.name / 'results/cook-12345/benchmark.csv').read_text() == 'synthetic workflow fixture only'
+    overlap=run('overlap','t4')
+    assert overlap.returncode==0,overlap.stdout+overlap.stderr
+    assert 'overlap.sbatch' in overlap.stdout
+    assert run('overlap','bad;partition').returncode==2
     assert run('submit', 'bad;partition').returncode == 2
     guard_env = dict(env)
     guard_env.pop('SLURM_JOB_ID', None)
     guard = subprocess.run(['bash', str(local / 'cook.sbatch')], env=guard_env,
                            capture_output=True, text=True)
     assert guard.returncode != 0 and 'Submit via sbatch' in guard.stderr
+    overlap_guard=subprocess.run(['bash',str(local/'overlap.sbatch')],env=guard_env,capture_output=True,text=True)
+    assert overlap_guard.returncode!=0 and 'Submit via sbatch' in overlap_guard.stderr
 print('COOK sync/snapshot/submit/fetch, path quoting, partition validation and allocation guard passed')

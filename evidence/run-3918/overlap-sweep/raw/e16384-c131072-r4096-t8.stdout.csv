@@ -1,0 +1,5 @@
+path,gpus,elements,payload_bytes,compute_elements,rounds,host_wall_ms,comm_max_abs_error,compute_max_abs_error
+concurrent,2,16384,65536,131072,4096,0.3528034,0,0
+comm_only,2,16384,65536,131072,4096,0.05163205,0,
+compute_only,2,16384,65536,131072,4096,0.3785388,,0
+serial,2,16384,65536,131072,4096,0.4249251,0,0

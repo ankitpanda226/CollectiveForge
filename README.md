@@ -5,6 +5,7 @@ independent CPU ring-collective model.
 
 **Status:** two-GPU NCCL execution and correctness validated on Tesla T4.
 A repeated ten-payload baseline is validated, with forty process trials.
+Independent compute/communication scheduling is also validated across six workloads.
 Custom GPU collectives and multi-node execution remain future work.
 
 ## Implemented
@@ -108,9 +109,32 @@ GPU/topology performance. All samples, including an outlier, were retained.
 
 ## Next work
 
-Broader topology/rank evaluation and compute/communication overlap experiments.
+Broader topology/rank evaluation, additional compute workloads and timeline
+verification of concurrent execution.
 Custom GPU ring transport, NVSHMEM, topology-aware scheduling, multi-node
 execution and fault recovery are not implemented.
 
 Related projects: [TensorForge](https://github.com/ankitpanda226/TensorForge) ·
 [WarpKV](https://github.com/ankitpanda226/WarpKV).
+
+## Compute/communication overlap experiment
+
+Validated by job **3918** on two T4 GPUs: a separate executable compares
+NCCL-only, synthetic FP32 compute-only, serial and concurrent-eligible schedules
+on two GPUs. Every measurement waits for both streams to finish; compute and
+collective outputs are validated independently on every rank. The original
+blocking AllReduce benchmark remains available.
+
+All **11 checks**, **48 processes / 192 samples** and **24 recomputed summaries**
+passed audit, with exact CPU agreement for active compute and collective outputs.
+Concurrent had lower recorded time in every paired trial, with **1.02–1.53× median
+speedups versus serial** across six workloads. The largest median ratio changed
+0.583 ms to 0.381 ms; the smallest improvement was about 2%.
+
+These are completed-operation host-wall timings for independent synthetic FP32
+arithmetic and NCCL, not isolated kernel, custom-transport or training speedups.
+The schedule permits concurrent work; timing alone does not establish simultaneous
+kernel execution. All trials and timing variation are retained.
+
+[Protocol and run command](docs/COMPUTE_OVERLAP.md) ·
+[Audited report](docs/RUN_3918.md) · [Comparison CSV](docs/RUN_3918_COMPARISON.csv)

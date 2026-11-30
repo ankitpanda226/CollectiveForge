@@ -1,0 +1,8 @@
+experiment=independent_fp32_fma timing=host_wall_sync_both_streams_each_iteration seed=7204 iterations=20 warmups=5 order=4 stream_flags=nonblocking NCCL_DEBUG=WARN
+device=Tesla T4 compute=7.5
+peer,0,0,0
+peer,0,1,1
+device=Tesla T4 compute=7.5
+peer,1,0,1
+peer,1,1,0
+nccl_runtime_version=22903 header_version=22903

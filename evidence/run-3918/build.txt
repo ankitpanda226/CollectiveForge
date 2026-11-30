@@ -1,0 +1,12 @@
+[ 25%] Building CUDA object CMakeFiles/collectiveforge_overlap.dir/kernels/overlap.cu.o
+[ 25%] Building CXX object CMakeFiles/overlap_reference_tests.dir/tests/overlap_reference_tests.cpp.o
+[ 50%] Building CUDA object CMakeFiles/collectiveforge.dir/kernels/main.cu.o
+[ 50%] Building CXX object CMakeFiles/reference_tests.dir/tests/reference_tests.cpp.o
+[ 62%] Linking CXX executable overlap_reference_tests
+[ 62%] Built target overlap_reference_tests
+[ 75%] Linking CXX executable reference_tests
+[ 75%] Built target reference_tests
+[ 87%] Linking CUDA executable collectiveforge
+[100%] Linking CUDA executable collectiveforge_overlap
+[100%] Built target collectiveforge
+[100%] Built target collectiveforge_overlap

@@ -1223,5 +1223,1552 @@
     "source": "results/remote/20261129T230233Z-2126086/results/cook-3833/nccl-warnings.cook053.202600.log",
     "published": "evidence/run-3833/nccl-warnings.cook053.202600.log",
     "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/binary-sha256.txt",
+    "published": "evidence/run-3918/binary-sha256.txt",
+    "sha256": "ea6681fcb459248676fb80b0b55e5fce3e673734fb726188f519702843bff899"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/build.txt",
+    "published": "evidence/run-3918/build.txt",
+    "sha256": "f51ff6e0b61c9910b7dfd4d62e0439e8e384a33c04ca94797b9cf45a45e1d620"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/cmake.txt",
+    "published": "evidence/run-3918/cmake.txt",
+    "sha256": "246a2f1394c1f89d947b498ec32196bac864589d0a4aa532c7990a6e011e9fa8"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/configure.txt",
+    "published": "evidence/run-3918/configure.txt",
+    "sha256": "a68e07568703d35e8b1311cd9596bab44d86e641813c56a5c9066372e7efb58c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/end-utc.txt",
+    "published": "evidence/run-3918/end-utc.txt",
+    "sha256": "654a362e7e8c6e1a3fb7307f54cd12f4a66a1b330a77738ca8d78f4499dc8f8c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/exit-code.txt",
+    "published": "evidence/run-3918/exit-code.txt",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/gpus.txt",
+    "published": "evidence/run-3918/gpus.txt",
+    "sha256": "1b4201ef45ed2204282de21e504ebc154c001a9ee41b5c12b330e9e0b150a187"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/linked-libraries.txt",
+    "published": "evidence/run-3918/linked-libraries.txt",
+    "sha256": "310de16feb3f3bbcfcc632b5ece0d0e81a60671464971369e0ad5404795ade13"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/logging-config.txt",
+    "published": "evidence/run-3918/logging-config.txt",
+    "sha256": "88d9a11d27952cafa8c9912ecad5b75d3054abedac33e20ef63334fd4d58f8e3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/modules.txt",
+    "published": "evidence/run-3918/modules.txt",
+    "sha256": "e5c3b8b0a0d0a6933b1736ff5d3c0eeb7fd0a2c92233a3c2614ab28cba395a1e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-paths.txt",
+    "published": "evidence/run-3918/nccl-paths.txt",
+    "sha256": "b0f3c05b517a3fa5b1d0245394730294c95142b01175211f1d4e1427676c0649"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-version.txt",
+    "published": "evidence/run-3918/nccl-version.txt",
+    "sha256": "a7b190572e28ca007fa52fe86b22cbf6df9b118ab844911856c7a9673b42d832"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208046.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208046.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208067.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208067.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208088.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208088.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208109.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208109.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208130.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208130.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208151.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208151.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208200.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208200.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208221.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208221.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208247.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208247.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208268.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208268.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208289.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208289.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208310.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208310.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208331.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208331.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208352.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208352.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208376.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208376.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208397.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208397.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208418.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208418.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208439.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208439.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208460.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208460.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208481.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208481.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208502.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208502.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208523.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208523.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208544.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208544.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208565.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208565.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208586.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208586.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208607.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208607.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208628.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208628.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208649.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208649.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208670.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208670.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208692.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208692.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208713.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208713.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208734.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208734.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208755.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208755.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208776.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208776.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208797.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208797.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208818.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208818.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208839.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208839.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208860.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208860.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208887.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208887.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208908.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208908.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208929.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208929.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208950.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208950.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208971.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208971.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.208992.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.208992.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209016.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209016.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209037.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209037.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209058.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209058.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209079.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209079.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209100.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209100.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209121.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209121.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209142.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209142.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209163.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209163.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209184.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209184.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nccl-warnings.cook053.209205.log",
+    "published": "evidence/run-3918/nccl-warnings.cook053.209205.log",
+    "sha256": "484473ee167ba1f6cf7eabe9a924855e50d77de868dccc5328da2b6392a64e57"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/nvcc.txt",
+    "published": "evidence/run-3918/nvcc.txt",
+    "sha256": "d039bce5999cd136f7ea930eee0408e108a8887b3ae7b0050de6071f20cd9817"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-progress.txt",
+    "published": "evidence/run-3918/overlap-progress.txt",
+    "sha256": "548f9652c3d47c97de9e4d6749defa8bbf6adab6f4f17303f60cdd8e19491f9b"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/manifest.json",
+    "published": "evidence/run-3918/overlap-sweep/manifest.json",
+    "sha256": "f06fcece5e8063fcb4f94667962d0a623afaa2143a6e9d35b77a1cb2c275a8c5"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t1.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t1.json",
+    "sha256": "3aee136c9dad5bd5fde3a5b75d9f88a8e88236e93d73e9d6915f82ff468c25e7"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t1.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t1.stderr.log",
+    "sha256": "67c02477aafeb22a349d839b0e9674cdc731043e53219700138769fb4b381c03"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t1.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t1.stdout.csv",
+    "sha256": "51cd950fee932ac08802e59603fbf86b7633f05137a5948a33d7599f4955a763"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t2.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t2.json",
+    "sha256": "41b43df560fb336bb6ded69c8f35b3b90d4af33760f8e7c816b4ebf9f9c05b1e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t2.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t2.stderr.log",
+    "sha256": "24f77304187f0ff6eff45423f9197fab5c5ae0796be94391aaa17aaa9e6cb03c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t2.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t2.stdout.csv",
+    "sha256": "5d0486d424e16ee4ec636ec2778bbe3c15f62d904820a714a5f95dc3ab7fa157"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t3.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t3.json",
+    "sha256": "377f3430c1283cdd1700bb3da946541d5f332fe8656fb8206d96447eb14c8313"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t3.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t3.stderr.log",
+    "sha256": "ad5a70c55fd01f8339f675e39c7f62aa46792f4fcfcf2cb4b4e72cebce73d6ac"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t3.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t3.stdout.csv",
+    "sha256": "3ecd415d064892d074dbeca0ee10cf6a4f21773b2fd559252b9322efc0ea0d3e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t4.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t4.json",
+    "sha256": "e70b52ba173c16c802d26a4e8679063778e83604bf70e747e602dadadaf23148"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t4.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t4.stderr.log",
+    "sha256": "f0ce8adadc10d4a0a712716d6b1367dcc9d2399237f10c1061b3ddbbc8afca0e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t4.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t4.stdout.csv",
+    "sha256": "584464003552345acf9a52f192860f9d6c19fd985c65c66e06e0ec69591f83fe"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t5.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t5.json",
+    "sha256": "a7eab628e5a56785a36dccd996852ab6257cef38a4e1b6d8dfe2ae4fdef59575"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t5.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t5.stderr.log",
+    "sha256": "6544fa4fefc9084881cc664cebda49800de27c1c6c8c3bb92d5dbeecd154f8ba"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t5.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t5.stdout.csv",
+    "sha256": "caa444fe11b4bf9d81e451781425d5e9c2dc6d8f1780bdded7aec10eb680f5bd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t6.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t6.json",
+    "sha256": "f0895095ef32409eb5c7d01940494529cf8c53b4d2d23cc0f6a67d55f2c94e08"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t6.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t6.stderr.log",
+    "sha256": "4e3b3fadf745e1e238dc16c30a666937baaa2d0480ce6dd747f5b4e2f497340a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t6.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t6.stdout.csv",
+    "sha256": "5459fd859314aee20f0200abb04d21e18808b3500506796e3b6f0ad4c825959e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t7.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t7.json",
+    "sha256": "bc82e104954c0840add935db79164709ca3010eb822552ded9b720886f75b3b5"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t7.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t7.stderr.log",
+    "sha256": "dcac0472904671e3e28c82e0562b8bfb54e62af37ec046eff7828d367f098dcd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t7.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t7.stdout.csv",
+    "sha256": "eec2f1a21e264f0e139f6217d9e9df7c1b128f6666cc95ee533f5dd7f7b88eda"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t8.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t8.json",
+    "sha256": "87084e6bcc48c4a4531ff579a4c515dc7eb4ce7767b4aa53f98800d3948c5ce1"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t8.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t8.stderr.log",
+    "sha256": "39132db8c68d7270cdc284d2658ae9301c02284927cf4f6807e291a840055bb3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r4096-t8.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r4096-t8.stdout.csv",
+    "sha256": "593dfdca33f9bdc337cebe950844e6b6273eec90f3e368908717a648458317d1"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t1.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t1.json",
+    "sha256": "a7c203d0e590ef70dbd7227ab252d0d78ada7e7240eef6c4391b1bffba1bd62d"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t1.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t1.stderr.log",
+    "sha256": "67c02477aafeb22a349d839b0e9674cdc731043e53219700138769fb4b381c03"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t1.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t1.stdout.csv",
+    "sha256": "aaa94da35607441e2a437123827f19b9fba7fdd8b72639ae6fcb2fdf6ce2e04d"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t2.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t2.json",
+    "sha256": "dc805748816bb17d1c46e87b121cabc292001f9693195b9562c2115db977243e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t2.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t2.stderr.log",
+    "sha256": "24f77304187f0ff6eff45423f9197fab5c5ae0796be94391aaa17aaa9e6cb03c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t2.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t2.stdout.csv",
+    "sha256": "4e694a9e943271640ea01ff4c3b8c788ad1ecca0b6aa1613fd5cc4ab0acedfe1"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t3.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t3.json",
+    "sha256": "0e959596f5440965d6c3aa9239b690313dbe894af9306f6a014450800c6c42e1"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t3.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t3.stderr.log",
+    "sha256": "ad5a70c55fd01f8339f675e39c7f62aa46792f4fcfcf2cb4b4e72cebce73d6ac"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t3.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t3.stdout.csv",
+    "sha256": "c13fc514b4b8f5e14e3b77f99aa8b84adfa2b805e29e42c7e877df25e9128466"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t4.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t4.json",
+    "sha256": "2ff8afe7dd8c1d80de8b2546157b3b5a2edcc07c00a9b216eeb8862d7930611e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t4.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t4.stderr.log",
+    "sha256": "f0ce8adadc10d4a0a712716d6b1367dcc9d2399237f10c1061b3ddbbc8afca0e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t4.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t4.stdout.csv",
+    "sha256": "662410be1f76d350cacaa23fcfbdfa66d1b46d1888657bd6f399f41b18fb8807"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t5.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t5.json",
+    "sha256": "f37b03f8c78c3cf1ffbe434165175417993d4b873764802d53b96a7beeff948d"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t5.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t5.stderr.log",
+    "sha256": "6544fa4fefc9084881cc664cebda49800de27c1c6c8c3bb92d5dbeecd154f8ba"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t5.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t5.stdout.csv",
+    "sha256": "c46912ceff8d117878928d65e5ba3ea3330456702ed097c9b4488dd0e5ec65c6"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t6.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t6.json",
+    "sha256": "baef5562c1774fd9e4a4f5d94d8ea1eef68d6c81343482e6f1fe1d3a9df95c00"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t6.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t6.stderr.log",
+    "sha256": "4e3b3fadf745e1e238dc16c30a666937baaa2d0480ce6dd747f5b4e2f497340a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t6.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t6.stdout.csv",
+    "sha256": "f458988e9d80404c532b3ba6aaeb025cec2412233529b225077c86053e18c746"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t7.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t7.json",
+    "sha256": "9100430d816a14b3daf8f5dcdec78153d33e1cd4d07d1aa270c819dfb73025a4"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t7.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t7.stderr.log",
+    "sha256": "dcac0472904671e3e28c82e0562b8bfb54e62af37ec046eff7828d367f098dcd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t7.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t7.stdout.csv",
+    "sha256": "95dff0ce6adc479651d0828d7ee179f1d5ff5fa693a31665d0734dbbbe61b51b"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t8.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t8.json",
+    "sha256": "d22ffc93ba3ba32c341e64ba6be91cee267c8b9a71f27c513a0e8208ce4c8376"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t8.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t8.stderr.log",
+    "sha256": "39132db8c68d7270cdc284d2658ae9301c02284927cf4f6807e291a840055bb3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e16384-c131072-r512-t8.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e16384-c131072-r512-t8.stdout.csv",
+    "sha256": "553d2709aa4625abc163fc68189e1e9b66edc8d4a34b1586748712ac06eb0587"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t1.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t1.json",
+    "sha256": "959ca204592f1bbd04a8e0f2104cfd56776ec9eec9e5e4ab9769e8c578f02662"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t1.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t1.stderr.log",
+    "sha256": "67c02477aafeb22a349d839b0e9674cdc731043e53219700138769fb4b381c03"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t1.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t1.stdout.csv",
+    "sha256": "3ea3c3168e51df882cbe979d88e08c6f00103fdae8506575a0535d6be37aa5d5"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t2.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t2.json",
+    "sha256": "ec982c11f7a335ab6f08b7430fab51575ccf1570127a72e011bd4701239ddd4e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t2.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t2.stderr.log",
+    "sha256": "24f77304187f0ff6eff45423f9197fab5c5ae0796be94391aaa17aaa9e6cb03c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t2.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t2.stdout.csv",
+    "sha256": "3516ac6cbbe043ffe5d29c6b7551ab11f82af0926568b8074c88b07a917346ff"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t3.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t3.json",
+    "sha256": "6c630450289d68761283f60b3c20bc8e8483562214444f944b6ddce0a383d402"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t3.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t3.stderr.log",
+    "sha256": "ad5a70c55fd01f8339f675e39c7f62aa46792f4fcfcf2cb4b4e72cebce73d6ac"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t3.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t3.stdout.csv",
+    "sha256": "a2e63ce6536bd799885d5e72921510e91966700a96056dc7a4c7021d1e1436f8"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t4.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t4.json",
+    "sha256": "7758bef6ec5b4a3f766363c98f78cf3dbf24a410326718b1c6a13b1ec6f5701e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t4.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t4.stderr.log",
+    "sha256": "f0ce8adadc10d4a0a712716d6b1367dcc9d2399237f10c1061b3ddbbc8afca0e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t4.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t4.stdout.csv",
+    "sha256": "fed10fc72f1d44f549f26dab5d47a35b0e9500e83b04c1514ba7d22bb656dfd0"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t5.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t5.json",
+    "sha256": "a07cdaa03f115193bec222ec4d8ccd2a37a30b52091ee9347421c7d1edc19df6"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t5.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t5.stderr.log",
+    "sha256": "6544fa4fefc9084881cc664cebda49800de27c1c6c8c3bb92d5dbeecd154f8ba"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t5.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t5.stdout.csv",
+    "sha256": "eb8952101cf2ac6b0a55c3fccf584e8d8140345b6d304cf43541f57f39948f99"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t6.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t6.json",
+    "sha256": "b8e860aea67d500b617f73d4e0f6b4258143a0d991fd4ebfda4ec4079e426d13"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t6.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t6.stderr.log",
+    "sha256": "4e3b3fadf745e1e238dc16c30a666937baaa2d0480ce6dd747f5b4e2f497340a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t6.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t6.stdout.csv",
+    "sha256": "6f6cf1a8883b64bb1fd3bd2a6552a619c12a8e47f2349462bbe01f5e128cd7ce"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t7.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t7.json",
+    "sha256": "fa084801a0d412e0e32a59c5da53f1c80bc69dd18535ab4a5e438e02dd28e102"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t7.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t7.stderr.log",
+    "sha256": "dcac0472904671e3e28c82e0562b8bfb54e62af37ec046eff7828d367f098dcd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t7.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t7.stdout.csv",
+    "sha256": "5da450bcf3dab77d37585d7e3db86c040ef1b5e4a1fb6ff62a48370a1f2f602f"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t8.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t8.json",
+    "sha256": "9e92bc391e646e5669cd398970d173f72ad09f3268181fcc8cc28f1eeb823fa8"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t8.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t8.stderr.log",
+    "sha256": "39132db8c68d7270cdc284d2658ae9301c02284927cf4f6807e291a840055bb3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r4096-t8.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r4096-t8.stdout.csv",
+    "sha256": "9e62d5e3e4a21a21c8664b837557e8d09fea74f9d9a3cb428ac8cc2911c2aec9"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t1.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t1.json",
+    "sha256": "e95281bcd582cd3e62c4545cff345d3d2fa17bbf9eeae62eb6ef6d57391f0668"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t1.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t1.stderr.log",
+    "sha256": "67c02477aafeb22a349d839b0e9674cdc731043e53219700138769fb4b381c03"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t1.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t1.stdout.csv",
+    "sha256": "042f5f54ea859f56451b55ef19d0037ea3c775791f4cf52a1778df10d2720b77"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t2.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t2.json",
+    "sha256": "df7487d7143fbd6d1268bee7a5a84540f487cbfdbb3bcaabcc036c4d6dc0111c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t2.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t2.stderr.log",
+    "sha256": "24f77304187f0ff6eff45423f9197fab5c5ae0796be94391aaa17aaa9e6cb03c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t2.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t2.stdout.csv",
+    "sha256": "d170f2461468aafd1358f34b9eaf4a92ec65fe06f7ffec914318c6a29975df96"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t3.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t3.json",
+    "sha256": "e0eb79aba8d2de8d48baff1e2fea3255c3191d39f5fb9823d020ce1e1503df66"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t3.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t3.stderr.log",
+    "sha256": "ad5a70c55fd01f8339f675e39c7f62aa46792f4fcfcf2cb4b4e72cebce73d6ac"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t3.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t3.stdout.csv",
+    "sha256": "a196211b66884cb76b5eea34b961a6ab0d06ffb39b45b3569286b715911d3357"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t4.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t4.json",
+    "sha256": "93806bdf11e1df3e9b00c15b0fd10f6ea2eb132b2121c6401e3ec1c3ed6dd7e0"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t4.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t4.stderr.log",
+    "sha256": "f0ce8adadc10d4a0a712716d6b1367dcc9d2399237f10c1061b3ddbbc8afca0e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t4.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t4.stdout.csv",
+    "sha256": "004eed6306b3c96f5ee134a9c1660faa26b0de2493410dcfcd03b71346557586"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t5.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t5.json",
+    "sha256": "844a2bb6cb6b0123f987ed106ccc3a20fbb74d5b08bc31b3ec2f69facc57adbc"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t5.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t5.stderr.log",
+    "sha256": "6544fa4fefc9084881cc664cebda49800de27c1c6c8c3bb92d5dbeecd154f8ba"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t5.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t5.stdout.csv",
+    "sha256": "b0fd75166478fb0f0711798e3c1af56fe73c02ded2a764c42ad746435a6bbc8d"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t6.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t6.json",
+    "sha256": "debf10a60bebdd8decec80f441cba400cc7021b0a28d9566cdc59a3cbd2175af"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t6.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t6.stderr.log",
+    "sha256": "4e3b3fadf745e1e238dc16c30a666937baaa2d0480ce6dd747f5b4e2f497340a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t6.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t6.stdout.csv",
+    "sha256": "3aead64aa480d36e3ce5ea12c9307d231d0cd7b805ed60570508a8731a6d3d60"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t7.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t7.json",
+    "sha256": "add2ebdb297d71038449afdd12a5c8d6f2f913662f38ee1d1e44a7a027e5258e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t7.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t7.stderr.log",
+    "sha256": "dcac0472904671e3e28c82e0562b8bfb54e62af37ec046eff7828d367f098dcd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t7.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t7.stdout.csv",
+    "sha256": "b2aa82e01d6a883a85ac064ab23925234c3e0d65c0f3c344d08d21d72dd6bd7a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t8.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t8.json",
+    "sha256": "7e2c7f96d9fc1b5a81240ee6fb5c174f29434b1e7fca087c2443210c81e1f420"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t8.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t8.stderr.log",
+    "sha256": "39132db8c68d7270cdc284d2658ae9301c02284927cf4f6807e291a840055bb3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e262147-c131072-r512-t8.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e262147-c131072-r512-t8.stdout.csv",
+    "sha256": "f36074612c10a9a2b54fc293d67566ceed4a3ea7c47fc395d05fc68ba57b7fc1"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t1.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t1.json",
+    "sha256": "2624c98206eb057635c006d781cd867fdf1a37dca726ee286d9ef22d140a16e7"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t1.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t1.stderr.log",
+    "sha256": "67c02477aafeb22a349d839b0e9674cdc731043e53219700138769fb4b381c03"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t1.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t1.stdout.csv",
+    "sha256": "97873c3834ed5380e3808dd33f13947ce4cfa3a26dbdaaa30b97b100081cef9b"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t2.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t2.json",
+    "sha256": "4ade4c48258feb68bfbffd66769d58a07fb4a01256edd3eb1d56d3d7c8087998"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t2.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t2.stderr.log",
+    "sha256": "24f77304187f0ff6eff45423f9197fab5c5ae0796be94391aaa17aaa9e6cb03c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t2.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t2.stdout.csv",
+    "sha256": "68ef5d82a95c2c5aac43e5157fd1fb173729ba13933a56ff0d4cd2284d8a8f9f"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t3.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t3.json",
+    "sha256": "18b67b88704c22a01b7809ea598e4f350ffef81cd45b05250a8f1bbba9ba0d42"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t3.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t3.stderr.log",
+    "sha256": "ad5a70c55fd01f8339f675e39c7f62aa46792f4fcfcf2cb4b4e72cebce73d6ac"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t3.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t3.stdout.csv",
+    "sha256": "12c4bfa88dee4e4614f76400846196be3e30ea1bdf8f21a43a06cc3d3971f613"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t4.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t4.json",
+    "sha256": "36c512396d3fbee9aedabf10af9c90c5e6f5e0b4985d4f274a42ed50395213d4"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t4.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t4.stderr.log",
+    "sha256": "f0ce8adadc10d4a0a712716d6b1367dcc9d2399237f10c1061b3ddbbc8afca0e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t4.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t4.stdout.csv",
+    "sha256": "f58b21e7f316db3acdf1c504eb2a62f1cb0cf17419a90d3a525c4d5c2114f273"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t5.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t5.json",
+    "sha256": "3fb78916388599b1693c411473357cdb2292d4868924b014fe10b47f8f0b3903"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t5.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t5.stderr.log",
+    "sha256": "6544fa4fefc9084881cc664cebda49800de27c1c6c8c3bb92d5dbeecd154f8ba"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t5.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t5.stdout.csv",
+    "sha256": "88ec9bdc8d94c5379665133bec430a8d2f290bbce511557e5c6d7955e71099bc"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t6.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t6.json",
+    "sha256": "abae5ef23f6dfa277fdc17673466c556122fb9aedd083efe98f080d5aac42cf9"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t6.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t6.stderr.log",
+    "sha256": "4e3b3fadf745e1e238dc16c30a666937baaa2d0480ce6dd747f5b4e2f497340a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t6.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t6.stdout.csv",
+    "sha256": "96853ff3b39f5250802e37d33184e94e10949206184e8b0b24098a4e69e7985f"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t7.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t7.json",
+    "sha256": "9a7412ff97e779da1f43eb706ec9b587897c91adbf61fe28b31585cbb550e715"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t7.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t7.stderr.log",
+    "sha256": "dcac0472904671e3e28c82e0562b8bfb54e62af37ec046eff7828d367f098dcd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t7.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t7.stdout.csv",
+    "sha256": "0cbb7ef8bc1e356a33296eacffdb15a654d66af55a721da0b6eca06ada79d905"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t8.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t8.json",
+    "sha256": "d7d089bb3ed8c23bb50e87ae3f7932adfcbc4c9d029dbad1580701476053e77c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t8.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t8.stderr.log",
+    "sha256": "39132db8c68d7270cdc284d2658ae9301c02284927cf4f6807e291a840055bb3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r4096-t8.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r4096-t8.stdout.csv",
+    "sha256": "3d8749cc482cbb115055cfdc5a99bb371983f151bb8926ee5ec4606a570f8ef7"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t1.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t1.json",
+    "sha256": "3355e673f1456094623e97ec70dd279d54568c8f3292c90dedefc439ce9ed9f1"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t1.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t1.stderr.log",
+    "sha256": "67c02477aafeb22a349d839b0e9674cdc731043e53219700138769fb4b381c03"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t1.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t1.stdout.csv",
+    "sha256": "b9825f3602cd7479c67b177537cd13409e7daea17b54a164df015c9a22357873"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t2.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t2.json",
+    "sha256": "b4a802163561c755de13d4765a47537ba0b2fcbcfba27ff4f0327031796c8824"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t2.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t2.stderr.log",
+    "sha256": "24f77304187f0ff6eff45423f9197fab5c5ae0796be94391aaa17aaa9e6cb03c"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t2.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t2.stdout.csv",
+    "sha256": "a597a658ff141e0dee83e932d7a12a05c1c3a62ebfd00352af71be2ff4f38ca0"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t3.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t3.json",
+    "sha256": "667d6fa8bb71fdee69883c7052379d08a771342e325790ee98cadff54b82a90b"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t3.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t3.stderr.log",
+    "sha256": "ad5a70c55fd01f8339f675e39c7f62aa46792f4fcfcf2cb4b4e72cebce73d6ac"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t3.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t3.stdout.csv",
+    "sha256": "c0deb1def3897239056d66c708e5b443ff3cc159cfaf82da25228efc7e51aa8a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t4.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t4.json",
+    "sha256": "c6476972b09547e93971253549a4fd0c0698c48c7ee41be12f0dc19cbfc28d13"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t4.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t4.stderr.log",
+    "sha256": "f0ce8adadc10d4a0a712716d6b1367dcc9d2399237f10c1061b3ddbbc8afca0e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t4.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t4.stdout.csv",
+    "sha256": "03997bc9c16e886dab792499245c8c843ee65d92991fdb03085230a8bfb3394f"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t5.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t5.json",
+    "sha256": "ed667684a782ee05ac338ec0df1c41cda890ae49b3a5873ca2163ed3b0a7884b"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t5.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t5.stderr.log",
+    "sha256": "6544fa4fefc9084881cc664cebda49800de27c1c6c8c3bb92d5dbeecd154f8ba"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t5.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t5.stdout.csv",
+    "sha256": "058df7e7dfefc63a088f5d322e8463b75e2ecdb505184ef4d8a66b91018a0f96"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t6.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t6.json",
+    "sha256": "41d00b79ce036ff0e7fc9f3b059587e8f055e06a6bb0ae6f5e53500e0fb42b3a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t6.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t6.stderr.log",
+    "sha256": "4e3b3fadf745e1e238dc16c30a666937baaa2d0480ce6dd747f5b4e2f497340a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t6.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t6.stdout.csv",
+    "sha256": "08797eee28bc294dcfe6632fb7167990225a5afe84433a2c14508f5c989d061e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t7.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t7.json",
+    "sha256": "b7db615d0dedef9a76c78c82e445cd42b393158913f0810cc1712cd08368090e"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t7.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t7.stderr.log",
+    "sha256": "dcac0472904671e3e28c82e0562b8bfb54e62af37ec046eff7828d367f098dcd"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t7.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t7.stdout.csv",
+    "sha256": "d758ba09e90983075aae22487b65c7148d2eba34326f9620e36e847b2f9ba98f"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t8.json",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t8.json",
+    "sha256": "a27319b7964bbdf98932c6849504ff55ca46c6735cb1df4cc5f05fbd9ad9c6ae"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t8.stderr.log",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t8.stderr.log",
+    "sha256": "39132db8c68d7270cdc284d2658ae9301c02284927cf4f6807e291a840055bb3"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/raw/e4194304-c131072-r512-t8.stdout.csv",
+    "published": "evidence/run-3918/overlap-sweep/raw/e4194304-c131072-r512-t8.stdout.csv",
+    "sha256": "2a736a757491b4c87e3cf837137b8f2acb15a7d53cffb5f8be1497b9c90d7e13"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/summary.csv",
+    "published": "evidence/run-3918/overlap-sweep/summary.csv",
+    "sha256": "234e09ee02f2113f563891be3a61f909289dde8fd4a0ae014e37126473dc9df2"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/overlap-sweep/trials.csv",
+    "published": "evidence/run-3918/overlap-sweep/trials.csv",
+    "sha256": "d179cfbea62f5be534b4013e3e5bd0b456d89d36333b37a197e16f24256036a5"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/run.log",
+    "published": "evidence/run-3918/run.log",
+    "sha256": "608b7df9d1d6bf9e38d31be83c902a6bd152bc8422a9251fa8e45313efd5ee7a"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/source-sha256.txt",
+    "published": "evidence/run-3918/source-sha256.txt",
+    "sha256": "ce330e4c34459d905cbaeb7343e24f74cd413ca9408964a323732f3e379d6749"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/start-utc.txt",
+    "published": "evidence/run-3918/start-utc.txt",
+    "sha256": "41055948dc2658d8a92742eddd9d5bf7d9850f9d8cb61e054a30ac2a81f72482"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/system-diagnostics.txt",
+    "published": "evidence/run-3918/system-diagnostics.txt",
+    "sha256": "a9175acb3acfa79a9b0a68a2e40466fde866b142d0fda2bac770f42457409465"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/tests.txt",
+    "published": "evidence/run-3918/tests.txt",
+    "sha256": "4149fc3ae7534ce851c966dbcd733c00d4f7e1365121fe58b414fb59f18c84b4"
+  },
+  {
+    "job": "3918",
+    "snapshot": "20261130T031454Z-2137498",
+    "source": "results/remote/20261130T031454Z-2137498/results/cook-3918/topology.txt",
+    "published": "evidence/run-3918/topology.txt",
+    "sha256": "c263d28e1992706d35264f8f8a8dbf4a75726d571a577ec4833b69569e2a386b"
   }
 ]
