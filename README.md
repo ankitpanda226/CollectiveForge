@@ -1,5 +1,7 @@
 # CollectiveForge
 
+Maintained by [Ankit Panda](https://github.com/ankitpanda226).
+
 CUDA/NCCL multi-GPU AllReduce correctness and benchmarking laboratory, with an
 independent CPU ring-collective model.
 
